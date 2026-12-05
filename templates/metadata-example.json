@@ -1,0 +1,11 @@
+{
+  "name": "Assessment Appeal Analyzer",
+  "description": "Example metadata: describe the plugin's purpose and supported workflows.",
+  "category": "Assessment & Appeals",
+  "version": "1.0.0",
+  "tags": [
+    "property tax",
+    "valuation",
+    "appeals"
+  ]
+}
